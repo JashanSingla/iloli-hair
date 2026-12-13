@@ -1,0 +1,2 @@
+# Keep generated lockfile out of GitHub's language statistics
+package-lock.json linguist-vendored
